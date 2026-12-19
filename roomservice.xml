@@ -14,4 +14,5 @@
  <!-- Kernel -->
  <project path="kernel/samsung/sm7225" name="android_kernel_samsung_sm7225" remote="me" revision="lineage-24.0" />
  <project path="hardware/samsung" name="android_hardware_samsung" remote="LineageOS" revision="lineage-24.0" />
+ <project path="packages/apps/CarrierSettings" name="CarrierSettings" remote="krazey" revision="main" />
 </manifest>
